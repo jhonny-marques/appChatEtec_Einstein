@@ -1,0 +1,85 @@
+/* ========================= */
+/* 📱 Responsividade Global */
+/* ========================= */
+
+/* Layout mobile-first (já padrão) */
+
+/* Tablets (≥ 600px) */
+@media (min-width: 600px) {
+    .container,
+    .contact-list,
+    .chat-container,
+    .user-profile-container {
+      padding: 20px;
+    }
+  
+    h1, h2, h3 {
+      font-size: 1.2rem;
+    }
+  
+    .btn {
+      font-size: 1rem;
+      padding: 10px 16px;
+    }
+  }
+  
+  /* Tablets maiores e telas médias (≥ 768px) */
+  @media (min-width: 768px) {
+    .container,
+    .contact-list,
+    .chat-container,
+    .user-profile-container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+  
+    h1, h2, h3 {
+      font-size: 1.4rem;
+    }
+  
+    .chat-header .contact-photo {
+      width: 55px;
+      height: 55px;
+    }
+  
+    .chat-input input {
+      font-size: 1rem;
+    }
+  }
+  
+  /* Laptops e telas grandes (≥ 1024px) */
+  @media (min-width: 1024px) {
+    .container,
+    .contact-list,
+    .chat-container,
+    .user-profile-container {
+      max-width: 900px;
+    }
+  
+    h1, h2 {
+      font-size: 1.6rem;
+    }
+  
+    .chat-messages {
+      padding: 20px 40px;
+    }
+  
+    .chat-message {
+      max-width: 60%; /* mais espaço para bolhas */
+    }
+  }
+  
+  /* Telas muito grandes (≥ 1440px) */
+  @media (min-width: 1440px) {
+    .container,
+    .contact-list,
+    .chat-container,
+    .user-profile-container {
+      max-width: 1100px;
+    }
+  
+    h1, h2 {
+      font-size: 1.8rem;
+    }
+  }
+  

@@ -1,0 +1,108 @@
+/* Container do header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #4a90e2; /* azul principal */
+    color: #fff;
+    padding: 12px 20px;
+    border-bottom: 1px solid #357ab8;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  }
+  
+  /* Título */
+  .header h1 {
+    font-size: 1.4rem;
+    font-weight: 600;
+    text-align: center;
+    flex: 1;
+    margin: 0;
+  }
+  
+  /* Navegação */
+  .header-nav {
+    display: flex;
+    gap: 10px;
+  }
+  
+  .header-nav .btn {
+    background: #fff;
+    color: #4a90e2;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+  
+  .header-nav .btn:hover {
+    background: #e6f0fa;
+  }
+  
+  /* Área do usuário */
+  .header-user {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  
+  .header-user img {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 8px;
+    border: 2px solid #fff;
+  }
+  
+  .header-user span {
+    font-size: 0.95rem;
+    font-weight: 500;
+  }
+  
+  /* Botão sair */
+  .header-user .btn {
+    background: #fff;
+    color: #d9534f; /* vermelho para destacar sair */
+    border: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+  
+  .header-user .btn:hover {
+    background: #f8d7da;
+    color: #c9302c;
+  }
+  
+  /* Responsividade */
+  @media (max-width: 600px) {
+    .header {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 15px;
+    }
+  
+    .header h1 {
+      font-size: 1.2rem;
+      text-align: left;
+      flex: unset;
+    }
+  
+    .header-nav {
+      width: 100%;
+      justify-content: space-around;
+    }
+  
+    .header-user {
+      width: 100%;
+      justify-content: space-between;
+    }
+  }
+  
